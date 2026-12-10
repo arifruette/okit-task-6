@@ -48,7 +48,7 @@ All done! ✨ 🍰 ✨
 [main]	INFO	cli include tests: None
 [main]	INFO	cli exclude tests: None
 [main]	INFO	running on Python 3.12.13
-Run started:2026-12-10 19:35:20.181498+00:00
+Run started:2026-12-10 19:42:11.073786+00:00
 
 Test results:
 	No issues identified.
@@ -93,6 +93,6 @@ tests\ru\hse\client\TestServerlessClientIntegrationAuth.py ............  [ 63%]
 tests\ru\hse\client\TestServerlessClientIntegrationData.py ............. [ 81%]
 .............                                                            [100%]
 
-============================= 72 passed in 7.40s ==============================
+============================= 72 passed in 7.63s ==============================
 ````
 
